@@ -1,0 +1,21 @@
+﻿case_type,court_type,judge_experience,lawyer_experience,evidence_strength,previous_cases,outcome
+Civil,High Court,15,10,Strong,5,Win
+Criminal,District Court,8,6,Weak,2,Lose
+Civil,High Court,20,15,Strong,10,Win
+Family,District Court,5,4,Moderate,1,Lose
+Criminal,Supreme Court,25,20,Strong,15,Win
+Civil,District Court,10,8,Moderate,3,Win
+Family,High Court,12,9,Weak,4,Lose
+Criminal,District Court,7,5,Weak,2,Lose
+Civil,Supreme Court,30,25,Strong,20,Win
+Family,High Court,18,12,Moderate,6,Win
+Criminal,High Court,14,11,Strong,7,Win
+Civil,District Court,6,5,Weak,2,Lose
+Family,Supreme Court,22,18,Strong,12,Win
+Criminal,District Court,9,7,Moderate,3,Lose
+Civil,High Court,16,13,Strong,8,Win
+Family,District Court,4,3,Weak,1,Lose
+Criminal,Supreme Court,28,22,Strong,18,Win
+Civil,District Court,11,9,Moderate,4,Win
+Family,High Court,13,10,Moderate,5,Win
+Criminal,District Court,6,4,Weak,2,Lose
